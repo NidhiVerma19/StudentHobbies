@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+{% load static %}
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/add.css' %}">
+</head>
+<body>
+
+
+{% block content %}
+
+<h2>Add Student</h2>
+
+<form method="post">
+    {% csrf_token %}
+
+    <!-- Student Name -->
+    <label>Student Name:</label>
+    <input type="text" name="name" placeholder="Enter name" required>
+
+    <!-- Age -->
+    <label>Age:</label>
+    <input type="number" name="age" placeholder="Enter age" required>
+
+    <!-- Hobbies -->
+    <label>Hobbies:</label><br>
+
+    <input type="text" name="hobbies" placeholder="Enter Hobbies">  <br>
+    
+
+    <br>
+
+    <!-- Submit -->
+    <button type="submit">Add Student</button>
+
+</form>
+
+{% endblock %}
+</body>
+</html>

@@ -1,0 +1,47 @@
+
+
+{% extends 'base.html' %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/view.css' %}">
+{% endblock %}
+      {% block content %}
+      <form action="" method="=get">
+        <input type="text" placeholder="search" name="search">
+        <button >Search</button>
+      </form>
+      {% for i in all_data %}
+      {% if i.hobbies == 'Reading book' %}
+      <img src="{% static 'images/read.png' %}" alt="" >
+      <h3>Name : {{i.name}}</h3>
+      <h3>Age : {{i.age}}</h3>
+      <h3>Hobbies : {{i.hobbies}}</h3>
+       <br>
+      {% elif i.hobbies == 'plyaing chess' %}
+      <img src="{% static 'images/chess.png' %}" alt="">
+        <h3>Name : {{i.name}}</h3>
+      <h3>Age : {{i.age}}</h3>
+      <h3>Hobbies : {{i.hobbies}}</h3>
+      <br>
+      {% elif i.hobbies == 'playing cricket' %}
+      <img src="{% static 'images/cricket.png' %}" alt="">
+       <h3>Name : {{i.name}}</h3>
+      <h3>Age : {{i.age}}</h3>
+      <h3>Hobbies : {{i.hobbies}}</h3>
+      <br>
+
+      {% endif %}
+      {% endfor %}
+      {% endblock %}
+    
+</body>
+</html>

@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/home.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<div class="hero">
+    <h2>Welcome to Student Hobbies Management</h2>
+    <p>Manage student hobbies in a simple and organized way</p>
+
+    <div class="buttons">
+        <a href="/add/"><button>Add Student</button></a>
+        <a href="/view/"><button class="secondary">View Students</button></a>
+    </div>
+</div>
+
+<div class="features">
+    <div class="card">
+        <h3>Add Students</h3>
+        <p>Easily add student details and their hobbies.</p>
+    </div>
+
+    <div class="card">
+        <h3>Manage Hobbies</h3>
+        <p>Store multiple hobbies for each student.</p>
+    </div>
+
+    <div class="card">
+        <h3>View Records</h3>
+        <p>See all students in a clean table format.</p>
+    </div>
+</div>
+
+{% endblock %}
